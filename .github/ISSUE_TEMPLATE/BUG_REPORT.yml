@@ -1,0 +1,29 @@
+name: Bug Report
+description: Something is not working
+title: "[BUG] <short summary>"
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      placeholder: e.g. image not optimized on build
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: Plugin config
+      placeholder: Paste relevant config (if any)
+  - type: input
+    id: version
+    attributes:
+      label: Plugin version
+      placeholder: e.g. 1.3.0
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I use the latest plugin version
+          required: true
+        - label: I searched existing issues

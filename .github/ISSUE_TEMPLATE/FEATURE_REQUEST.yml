@@ -1,0 +1,16 @@
+name: Feature Request
+description: Suggest a new feature
+title: "[FEATURE] <short summary>"
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you want?
+      placeholder: e.g. Add retina image support
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful?
+      placeholder: Explain the benefit
